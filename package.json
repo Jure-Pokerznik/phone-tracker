@@ -1,0 +1,26 @@
+{
+  "name": "tmobile-hr-simpa-tracker",
+  "version": "1.0.0",
+  "description": "Daily price tracker for prepaid phones on hrvatskitelekom.hr",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:headed": "node scraper.js --headed --debug",
+    "scrape:dry": "node scraper.js --dry",
+    "dashboard": "node server.js",
+    "demo": "node scripts/seed-demo.js && DB_PATH=data/demo.db node server.js",
+    "test": "node test/run.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.66.0"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

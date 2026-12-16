@@ -1,0 +1,27 @@
+{
+  "url": "https://www.hrvatskitelekom.hr/simpa-mobiteli?noredirect=1&sorttype=price&sortorder=asc",
+  "dbPath": "data/tracker.db",
+  "headless": true,
+  "navTimeoutMs": 45000,
+  "maxLoadMoreClicks": 40,
+  "loadMoreSelector": "",
+  "loadMorePattern": "(učitaj|učitajte|prikaži|prikaz|više|još|load more)",
+  "exclude": {
+    "names": [
+      "TCL MOVETIME Family Watch MT46X",
+      "360 Botslab Kids Watch E3 Pro",
+      "T Tablet 2 5G uz Flip Case",
+      "TCL Linkhub HH515LM 5G",
+      "Samsung Galaxy Tab A11+ 5G",
+      "TCL OneTouch 4042S",
+      "TCL OneTouch 4043"
+    ],
+    "keywords": [
+      "watch",
+      "re:\\btablet\\b",
+      "re:\\btab\\b",
+      "linkhub"
+    ]
+  },
+  "minItemsSanityRatio": 0.5
+}
